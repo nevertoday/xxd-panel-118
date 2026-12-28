@@ -1,6 +1,6 @@
 interface:
   display_name: "/xxd-panel-118"
-  short_description: "石墨留白素描志：用石墨铅笔排线重新构图照片主体，灰调为主，留白极多"
+  short_description: "灰铅一点彩·不对称构图·书店包书纸：用石墨铅笔排线重新构图照片主体，灰调为主，留白极多"
   default_prompt: "Use $xxd-panel-118 to turn my photo into Graphite Whitespace Sketch Chronicle artwork."
 
 policy:

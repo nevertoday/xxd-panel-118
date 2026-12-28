@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 118｜Graphite Whitespace Sketch Chronicle: makes a fresh art-directed recomposition of a photo as a hand-drawn graphite pencil sketch — the key subject, a structural detail or a few related objects grouped as a theme, drawn with pencil outlines, natural hatching, a little cross-hatching and light grey tones, loose and slightly naive rather than academic, freely moved, enlarged, shrunk or cropped, even when the original framing is weak, inside very large deliberate whitespace, mostly black, white and graphite grey with at most one or two small accent colours taken from the photo, and a few quiet words in any language. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-118 or asks for graphite pencil sketch, hatching or minimal black-and-white drawing with lots of whitespace from a photo.",
-  "short_description": "石墨留白素描志：用石墨铅笔排线重新构图照片主体，灰调为主，留白极多",
+  "short_description": "灰铅一点彩·不对称构图·书店包书纸：用石墨铅笔排线重新构图照片主体，灰调为主，留白极多",
   "zh-CN": {
-    "name": "石墨留白素描志",
+    "name": "灰铅一点彩·不对称构图·书店包书纸",
+    "old_name": "石墨留白素描志",
+    "open": "嫌照片背景太满，不如拿铅笔重排一遍。抢镜的杂物直接舍掉，只在灰白排线里点一抹淡彩。",
+    "points": [
+      {
+        "title": "绿色绕开了心形大叶",
+        "text": "心形大叶和紫砂壶那张，原图大叶和树丛都是绿的。画里大叶用了黑白铅笔，灰绿借给左上标题和右边一片小叶。大叶不涂绿，细密叶脉就没被糊住。标题带了绿，不用加黑也和素描分得开。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "连大太阳都敢不画",
+        "text": "夕阳下放风筝那张，正中大太阳干脆没画。这片空出后，风筝的长飘带特别清楚。它和左上斜字一左一右，把人和风筝拉出往右上走的势头。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "记住「识别色」，就是从原图抽出一两种代表色。写提示词时，先用石墨铅笔打底，再限定它只做局部强调。用得少，才从灰白里跳得出来。",
+    "trick_prompt": "手绘石墨铅笔插画，主动删减背景，松动排线配不对称大留白，取一两种识别色局部强调，配少量短句。",
+    "when": "背景偏杂的日常照片就能用：摆着花瓶的木桌、树影茶席，或者窗边花束。",
     "tagline": "留下照片里值得记住的关系，用铅笔和大片留白重新构图。",
     "look": "不照搬原图构图，而是挑出关键主体、局部结构或几样相关物件，组合成一张主题素描，原图主体再小、背景再乱也会重新安排。画法是石墨铅笔轮廓、自然排线、少量交叉排线和轻微灰调，造型松动、略稚拙，像插画速写，不是学院派写实。主体可以偏心、贴边、放大、缩小或裁切，四周是大量有意识的留白。整体以黑白和石墨灰为主，最多从照片取一两种颜色点在局部。文字只有几个词或一句话，安静地放在留白里。",
     "traits": ["石墨轮廓", "排线灰调", "松弛稚拙素描", "灰色主导", "少量源图色", "超大留白"],
