@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 118｜Graphite Whitespace Sketch Chronicle
+# XXD Panel 118｜Grey Pencil, One Colour · Asymmetric Layout · Bookshop Wrap
 
 **Keeps the relationships worth remembering in a photo, then recomposes them with pencil and open space.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+When a photo feels too busy, take a pencil to it and rearrange the scene. Drop the distracting clutter, keep the loose grey hatching, and add just a touch of colour.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Green skirts the big heart-shaped leaf"><br><strong>Green skirts the big heart-shaped leaf</strong><br>In the image with the heart-shaped leaf and Yixing teapot, the large leaf and the shrubs are green in the original photo. In the drawing, the leaf is rendered in black-and-white pencil; muted green appears in “A Quieter Day” at the upper left and on a small leaf at the lower right. Leaving the big leaf uncoloured keeps its fine veins clear. The green in the title also separates it from the sketch without needing black.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="Even the big sun can disappear"><br><strong>Even the big sun can disappear</strong><br>In the image of someone flying a kite at sunset, the large sun in the centre is simply left out of the drawing. That open space makes the kite's long tail stand out. Together, the tail and “A Brighter Tomorrow” at the upper left give the person and kite an upward-right sense of movement.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Remember “signature colours”: pick one or two colours from the original image that identify it. In your prompt, start with graphite pencil, then limit those colours to small areas of emphasis. Used sparingly, they stand out against the grey.
+
+Copy this line:
+
+> Hand-drawn graphite pencil illustration, actively simplify the background, loose hatching with generous asymmetrical whitespace, use one or two signature colours for local emphasis, add a few short phrases.
+
+**When to use it:** Try this with everyday photos that have a busy background: a wooden table with a vase, a tea setting in the shade of trees, or flowers by a window.
+
+**Formerly:** Graphite Whitespace Sketch Chronicle<br>**Keywords:** Graphite outlines · Hatching and grey tone · Loose naive sketch · Grey-led palette · A little photo colour · Very wide whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 118 prompt.
 
-- **What it looks like:** The original framing is not copied: the key subject, a structural detail or a few related objects are chosen and grouped into one themed sketch, rearranged even when the subject is tiny or the background messy. It is drawn with graphite pencil outlines, natural hatching, a little cross-hatching and light grey tones, loose and slightly naive like an illustrator's sketch rather than academic realism. The subject may be moved off-centre, set against an edge, enlarged, shrunk or cropped, with large, deliberate whitespace all around. The look is mainly black, white and graphite grey, with at most one or two colours from the photo used in small spots. Text is only a few words or one line, resting quietly in the space.
-- **Keywords:** Graphite outlines · Hatching and grey tone · Loose naive sketch · Grey-led palette · A little photo colour · Very wide whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

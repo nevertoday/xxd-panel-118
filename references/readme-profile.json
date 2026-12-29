@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 118｜Graphite Whitespace Sketch Chronicle: makes a fresh art-directed recomposition of a photo as a hand-drawn graphite pencil sketch — the key subject, a structural detail or a few related objects grouped as a theme, drawn with pencil outlines, natural hatching, a little cross-hatching and light grey tones, loose and slightly naive rather than academic, freely moved, enlarged, shrunk or cropped, even when the original framing is weak, inside very large deliberate whitespace, mostly black, white and graphite grey with at most one or two small accent colours taken from the photo, and a few quiet words in any language. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-118 or asks for graphite pencil sketch, hatching or minimal black-and-white drawing with lots of whitespace from a photo.",
+  "skill_description": "XXD Panel 118｜Grey Pencil, One Colour · Asymmetric Layout · Bookshop Wrap: makes a fresh art-directed recomposition of a photo as a hand-drawn graphite pencil sketch — the key subject, a structural detail or a few related objects grouped as a theme, drawn with pencil outlines, natural hatching, a little cross-hatching and light grey tones, loose and slightly naive rather than academic, freely moved, enlarged, shrunk or cropped, even when the original framing is weak, inside very large deliberate whitespace, mostly black, white and graphite grey with at most one or two small accent colours taken from the photo, and a few quiet words in any language. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-118 or asks for graphite pencil sketch, hatching or minimal black-and-white drawing with lots of whitespace from a photo.",
   "short_description": "灰铅一点彩·不对称构图·书店包书纸：用石墨铅笔排线重新构图照片主体，灰调为主，留白极多",
   "zh-CN": {
     "name": "灰铅一点彩·不对称构图·书店包书纸",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Graphite Whitespace Sketch Chronicle",
+    "name": "Grey Pencil, One Colour · Asymmetric Layout · Bookshop Wrap",
+    "old_name": "Graphite Whitespace Sketch Chronicle",
+    "open": "When a photo feels too busy, take a pencil to it and rearrange the scene. Drop the distracting clutter, keep the loose grey hatching, and add just a touch of colour.",
+    "points": [
+      {
+        "title": "Green skirts the big heart-shaped leaf",
+        "text": "In the image with the heart-shaped leaf and Yixing teapot, the large leaf and the shrubs are green in the original photo. In the drawing, the leaf is rendered in black-and-white pencil; muted green appears in “A Quieter Day” at the upper left and on a small leaf at the lower right. Leaving the big leaf uncoloured keeps its fine veins clear. The green in the title also separates it from the sketch without needing black.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "Even the big sun can disappear",
+        "text": "In the image of someone flying a kite at sunset, the large sun in the centre is simply left out of the drawing. That open space makes the kite's long tail stand out. Together, the tail and “A Brighter Tomorrow” at the upper left give the person and kite an upward-right sense of movement.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "Remember “signature colours”: pick one or two colours from the original image that identify it. In your prompt, start with graphite pencil, then limit those colours to small areas of emphasis. Used sparingly, they stand out against the grey.",
+    "trick_prompt": "Hand-drawn graphite pencil illustration, actively simplify the background, loose hatching with generous asymmetrical whitespace, use one or two signature colours for local emphasis, add a few short phrases.",
+    "when": "Try this with everyday photos that have a busy background: a wooden table with a vase, a tea setting in the shade of trees, or flowers by a window.",
     "tagline": "Keeps the relationships worth remembering in a photo, then recomposes them with pencil and open space.",
     "look": "The original framing is not copied: the key subject, a structural detail or a few related objects are chosen and grouped into one themed sketch, rearranged even when the subject is tiny or the background messy. It is drawn with graphite pencil outlines, natural hatching, a little cross-hatching and light grey tones, loose and slightly naive like an illustrator's sketch rather than academic realism. The subject may be moved off-centre, set against an edge, enlarged, shrunk or cropped, with large, deliberate whitespace all around. The look is mainly black, white and graphite grey, with at most one or two colours from the photo used in small spots. Text is only a few words or one line, resting quietly in the space.",
     "traits": ["Graphite outlines", "Hatching and grey tone", "Loose naive sketch", "Grey-led palette", "A little photo colour", "Very wide whitespace"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "石墨と余白の素描誌",
-    "tagline": "写真の中の覚えておきたい関係を残し、鉛筆と余白で構図を組み直します。",
+    "name": "鉛筆の灰色にひとさじの色・非対称構図・書店の包装紙",
+    "old_name": "石墨と余白の素描誌",
+    "open": "写真の背景がごちゃついて見えるなら、鉛筆でいちど組み直してみましょう。目を引く小物は思い切って省き、灰色の線描に淡い色をひとさじだけ添えます。",
+    "points": [
+      {
+        "title": "大きなハート形の葉には緑を使わない",
+        "text": "ハート形の大きな葉と紫砂の急須がある絵では、元の写真の大きな葉も木々も緑です。絵では大きな葉を白黒の鉛筆で描き、灰緑色は左上のタイトルと右側の小さな葉に使っています。大きな葉を緑で塗らないので、細かな葉脈が色に埋もれません。タイトルに緑が入ることで、黒を足さなくても素描の中で見分けやすくなっています。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "大きな太陽まで描かない",
+        "text": "夕日の下で凧を揚げる絵では、真ん中の大きな太陽を思い切って描いていません。そこを空けたことで、凧の長い飾りひもがくっきり見えます。左上の斜め文字と、右上の凧から伸びる飾りひもが、人と凧に右上へ向かう勢いを生み出しています。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "「識別色」を覚えておきましょう。元の写真から代表的な色を1、2色だけ取り出すことです。プロンプトでは、まずグラファイト鉛筆で描き、その色を一部の強調にだけ使うよう指定します。少しだけ使うから、灰色の中でぱっと浮かびます。",
+    "trick_prompt": "手描きのグラファイト鉛筆イラスト、背景を意図的に省略し、ゆるやかなハッチングと非対称の大きな余白、1、2色の識別色を部分的な強調に使い、短い文を少し添える。",
+    "when": "背景がごちゃつきがちな日常写真に使えます。花瓶を置いた木のテーブル、木漏れ日の下の茶卓、窓辺の花束などです。",
+    "tagline": "写真の中に残したい関係を、鉛筆と大きな余白で組み直します。",
     "look": "元の構図はなぞらず、要となる主役、構造の一部、関連する物をいくつか選んで、ひとつのテーマのある素描にまとめます。主役が小さくても背景が散らかっていても並べ直します。描き方は黒鉛鉛筆の輪郭、自然なハッチング、少しのクロスハッチング、淡いグレーの調子で、アカデミックな写実ではなく、ゆるく少し素朴なイラストのスケッチです。主役は中心から外したり、端に寄せたり、大きくしたり小さくしたり、切り取ったりでき、まわりには意図した広い余白をとります。全体は黒、白、鉛筆のグレーが中心で、写真から取った色は多くても一、二色を小さく使うだけです。文字は数語か一行だけで、余白に静かに置かれます。",
-    "traits": ["黒鉛の輪郭", "ハッチングとグレー", "ゆるく素朴な素描", "グレーが主役", "写真の色を少し", "とても広い余白"],
+    "traits": ["グラファイトの輪郭線", "ハッチングの灰色調", "ゆるく素朴なスケッチ", "灰色が主役", "写真の色を少しだけ", "大きく取った余白"],
     "good": [
       "テーマとしてまとめられる関連した物がいくつかある写真：コーヒーカップと本、作業台の道具、リュックと登山靴",
       "主役が小さい、構図がふつうで並べ直したいスナップ：遠くの人、隅の猫、テーブルの一角",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "흑연 여백 스케치 기록",
-    "tagline": "사진 속 기억할 만한 관계를 남기고, 연필과 여백으로 구도를 새로 짭니다.",
+    "name": "회색 연필에 색 한 점 · 비대칭 구도 · 서점 책 포장지",
+    "old_name": "흑연 여백 스케치 기록",
+    "open": "사진 배경이 복잡하다면 연필로 구성을 다시 짜 봐요. 눈에 띄는 잡동사니는 덜어내고, 회색 해칭 사이에 옅은 색을 살짝 얹어요.",
+    "points": [
+      {
+        "title": "초록을 비켜 간 하트 잎",
+        "text": "하트 모양 큰 잎과 자사호가 있는 그림이에요. 원본 사진에서는 큰 잎과 나무숲이 모두 초록색이에요. 완성된 그림은 큰 잎을 흑백 연필로 그리고, 회녹색은 왼쪽 위의 제목 'A Quieter Day'와 오른쪽의 작은 잎 하나에만 더했어요. 큰 잎에 초록을 칠하지 않아 촘촘한 잎맥이 뭉개지지 않았고, 제목에 초록을 더해 흑백 소묘 속에서도 또렷하게 보여요.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "큰 해도 과감히 생략",
+        "text": "석양 아래 연을 날리는 그림이에요. 한가운데의 커다란 해는 아예 그리지 않았어요. 그 자리를 비우니 연의 긴 꼬리가 또렷해져요. 왼쪽 위에 비스듬히 놓인 제목 'A Brighter Tomorrow'와 연이 사람과 함께 오른쪽 위로 향하는 흐름을 만들어요.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "'식별색'은 원본에서 대표색 한두 가지를 뽑는 거예요. 프롬프트에는 먼저 흑연 연필로 바탕을 잡고, 그 색을 일부만 강조하도록 범위를 정해요. 적게 써야 회색 사이에서 색이 눈에 띄어요.",
+    "trick_prompt": "손으로 그린 흑연 연필 일러스트, 배경 적극적으로 덜어내기, 느슨한 해칭, 비대칭 구도의 넓은 여백, 대표색 한두 가지를 일부에 강조, 짧은 문구 몇 개",
+    "when": "배경이 복잡한 일상 사진에 써 보세요. 꽃병을 둔 나무 탁자, 나무 그림자가 드리운 다구, 창가의 꽃다발 같은 장면에 잘 맞아요.",
+    "tagline": "사진에서 기억할 만한 관계를 남기고, 연필과 넓은 여백으로 구도를 다시 짜요.",
     "look": "원래 구도를 따르지 않고, 핵심 주인공, 구조의 일부, 관련된 물건 몇 가지를 골라 하나의 주제 스케치로 묶습니다. 주인공이 아주 작거나 배경이 어수선해도 새로 배치합니다. 흑연 연필 윤곽, 자연스러운 해칭, 약간의 크로스 해칭, 옅은 회색 톤으로 그리며, 아카데믹한 사실 묘사가 아니라 느슨하고 조금 서툰 일러스트 스케치입니다. 주인공은 중심에서 비키거나 가장자리에 붙이거나 키우고 줄이고 자를 수 있으며, 주위에는 의도한 넓은 여백이 있습니다. 전체는 검정, 흰색, 흑연 회색이 중심이고, 사진에서 가져온 색은 많아야 한두 가지를 작은 부분에만 씁니다. 글자는 몇 단어나 한 줄뿐으로 여백에 조용히 놓입니다.",
-    "traits": ["흑연 윤곽", "해칭과 회색 톤", "느슨하고 서툰 스케치", "회색 중심", "사진 색 약간", "아주 넓은 여백"],
+    "traits": ["흑연 윤곽선", "해칭과 회색조", "느슨하고 서툰 연필 소묘", "회색이 주를 이루는 색조", "원본 사진의 색을 조금만", "아주 넓은 여백"],
     "good": [
       "주제로 묶을 수 있는 관련 물건이 몇 가지 있는 사진: 커피잔과 책, 작업대의 공구, 배낭과 등산화",
       "주인공이 작거나 구도가 평범해 다시 배치하고 싶은 스냅: 멀리 있는 사람, 구석의 고양이, 탁자 한쪽",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "سجلّ اسكتشات الغرافيت والفراغ",
-    "tagline": "يحتفظ بالعلاقات الجديرة بالتذكر في الصورة، ثم يعيد تكوينها بقلم الرصاص والفراغ.",
+    "name": "رصاص رمادي ولمسة لون · تكوين غير متماثل · ورق لفّ الكتب",
+    "old_name": "سجلّ اسكتشات الغرافيت والفراغ",
+    "open": "إذا بدت خلفية الصورة مزدحمة، فأعد ترتيبها بقلم رصاص. احذف الأشياء التي تزاحم الموضوع، واترك لمسة لون خفيفة وسط تهشير رمادي وأبيض.",
+    "points": [
+      {
+        "title": "الأخضر يفسح المجال للورقة ذات الشكل القلبي",
+        "text": "في مشهد الورقة الكبيرة على شكل قلب وإبريق شاي من طين زيشا، الورقة والشجيرات خضراء في الصورة الأصلية. في الرسم، رُسمت الورقة الكبيرة بتهشير أسود وأبيض بقلم الرصاص، وظهر الأخضر الرمادي في العنوان أعلى اليسار وفي ورقة صغيرة على اليمين. ترك الورقة بلا لون أخضر يُبقي عروقها الدقيقة واضحة. ويجعل اللون الأخضر العنوان متميزاً عن الرسم الخطي من دون الحاجة إلى إضافة الأسود.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "حتى الشمس الكبيرة غائبة",
+        "text": "في مشهد الطائرة الورقية عند الغروب، تُركت الشمس الكبيرة في الوسط خارج الرسم عمداً. هذا الفراغ يجعل ذيل الطائرة الطويل واضحاً جداً. وهي مع العنوان المائل أعلى اليسار، كلٌّ في جهة، تصنعان إحساساً بحركة تتجه نحو أعلى اليمين.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "تذكّر «الألوان الدالّة»: استخرج لوناً أو لونين بارزين من الصورة الأصلية. في الموجّه، ابدأ بقلم رصاص من الغرافيت، ثم اجعل اللون مقتصراً على إبراز مواضع بعينها. كلما قلّ استخدامه، بدا أوضح بين درجات الرمادي.",
+    "trick_prompt": "رسم توضيحي يدوي بقلم رصاص من الغرافيت، تقليل عناصر الخلفية عمداً، تهشير بخطوط رصاصية فضفاضة، وتكوين غير متماثل يترك مساحات واسعة فارغة، استخراج لون أو لونين بارزين من الصورة لإبراز مواضع بعينها، مع عدد قليل من العبارات القصيرة.",
+    "when": "يناسب الصور اليومية ذات الخلفيات المزدحمة: طاولة خشبية عليها مزهرية، أو مائدة شاي تحت ظلال الأشجار، أو باقة زهور قرب النافذة.",
+    "tagline": "يحفظ العلاقات الجديرة بالتذكّر في الصورة، ثم يعيد تكوينها بقلم رصاص ومساحات واسعة من البياض.",
     "look": "لا يُنسخ التأطير الأصلي، بل يُختار العنصر الأساسي أو تفصيل من بنيته أو بضعة أشياء مترابطة وتُجمع في اسكتش واحد ذي موضوع، ويُعاد ترتيبها حتى لو كان العنصر صغيراً جداً أو الخلفية فوضوية. يُرسم بخطوط قلم غرافيت وتظليل طبيعي وقليل من التظليل المتقاطع ودرجات رمادية خفيفة، مرتخياً وفيه شيء من السذاجة كاسكتش رسام لا كواقعية أكاديمية. يمكن إزاحة العنصر عن المركز أو إلصاقه بحافة أو تكبيره أو تصغيره أو قصه، مع فراغ واسع مقصود من حوله. يغلب الأسود والأبيض ورمادي الغرافيت، ولا يُستعمل من ألوان الصورة إلا لون أو لونان على الأكثر في مواضع صغيرة. النص بضع كلمات أو سطر واحد فقط، يستقر بهدوء في الفراغ.",
-    "traits": ["محيطات الغرافيت", "تظليل ودرجات رمادية", "اسكتش مرتخٍ ساذج", "الرمادي هو الغالب", "قليل من ألوان الصورة", "فراغ واسع جداً"],
+    "traits": ["خطوط خارجية بالغرافيت", "تهشير بدرجات رمادية", "رسم حرّ وبسيط بقلم الرصاص، بطابع طفولي", "غلبة اللون الرمادي", "لمسات قليلة من ألوان الصورة الأصلية", "مساحات واسعة جداً من البياض"],
     "good": [
       "صور فيها بضعة أشياء مترابطة يمكن أن تصنع موضوعاً: فنجان قهوة وكتاب، أدوات على طاولة عمل، حقيبة ظهر وحذاء مشي",
       "لقطات بعنصر صغير أو تأطير عادي تحتاج إلى إعادة ترتيب: شخص بعيد، قطة في زاوية، جزء من طاولة",
